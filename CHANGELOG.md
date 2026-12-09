@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.0.10](https://github.com/vst/clompse/compare/v0.0.9...v0.0.10) (2026-12-09)
+
+
+### Bug Fixes
+
+* **deps:** upgrade nixpkgs to v26.11 ([5c22150](https://github.com/vst/clompse/commit/5c22150a8c18bce256eed6f34456a48af0134b18))
+
 ## [0.0.9](https://github.com/vst/clompse/compare/v0.0.8...v0.0.9) (2026-07-24)
 
 
