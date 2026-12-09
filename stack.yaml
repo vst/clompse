@@ -1,5 +1,5 @@
 ## This resolver should correspond to our nixpkgs version (at least baseline):
-resolver: lts-24.45
+resolver: nightly-2026-09-13
 
 ## Our local packages:
 packages:
@@ -32,7 +32,7 @@ extra-deps:
   - git: https://codeberg.org/daniel-casanueva/hetzner.git
     commit: 6041f36d966f5eb2899e66dfc582b9d327666768
   - github: brendanhay/amazonka
-    commit: a7d699be1076e2aad05a1930ca3937ffea954ad8
+    commit: b562aa3f24845e34b95748daae671860017426be
     subdirs:
       - lib/amazonka
       - lib/amazonka-core

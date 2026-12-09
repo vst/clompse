@@ -2,7 +2,7 @@
   description = "clompse - Patrol Cloud Resources";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.05";
+    nixpkgs.url = "github:NixOS/nixpkgs/nixos-26.11";
     flake-parts.url = "github:hercules-ci/flake-parts";
     hetzner-src = {
       url = "git+https://codeberg.org/daniel-casanueva/hetzner?rev=6041f36d966f5eb2899e66dfc582b9d327666768";
